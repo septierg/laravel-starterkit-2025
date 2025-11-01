@@ -1,0 +1,51 @@
+# -------------------------
+# Laravel & PHP
+# -------------------------
+/vendor
+/node_modules
+/public/build
+/public/hot
+/storage/*.key
+/storage/pail
+.env
+.env.backup
+.env.production
+Homestead.json
+Homestead.yaml
+
+# -------------------------
+# SSR / Vite
+# -------------------------
+/bootstrap/ssr
+
+# -------------------------
+# Logs & cache
+# -------------------------
+*.log
+.phpunit.result.cache
+.phpunit.cache
+.phpactor.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -------------------------
+# IDEs / Editors
+# -------------------------
+/.idea
+/.vscode
+/.zed
+/.fleet
+
+# -------------------------
+# OS generated files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Misc
+# -------------------------
+/.npm
+/auth.json
+/.nova
